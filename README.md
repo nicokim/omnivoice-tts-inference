@@ -17,7 +17,7 @@ model, such as a fine-tune's emotions or speaking rates, are the caller's config
 pip install omnivoice-tts-inference
 ```
 
-Python 3.10 or newer. Spanish text normalization needs the `tn` extra
+Python 3.11 or newer. Spanish text normalization needs the `tn` extra
 ([Text normalization (Spanish)](#text-normalization-spanish)), and FlashInfer is a separate install
 ([FlashInfer and int8](#flashinfer-and-int8)).
 

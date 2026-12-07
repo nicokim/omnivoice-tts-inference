@@ -206,7 +206,7 @@ _BRACKET_TAG_RE = re.compile(r"\[[^\[\]]*\]")
 
 _TN_INSTALL_MSG = (
     "Spanish text normalization needs nemo-text-processing: "
-    "pip install 'omnivoice-tts-inference[tn]' (Linux x86_64, CPython 3.10-3.13, a C compiler). "
+    "pip install 'omnivoice-tts-inference[tn]' (Linux x86_64, CPython 3.11-3.13, a C compiler). "
     "Elsewhere, install pynini from conda-forge first, then nemo-text-processing."
 )
 

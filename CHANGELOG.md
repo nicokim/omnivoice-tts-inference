@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.2.0](https://github.com/nicokim/omnivoice-tts-inference/compare/v0.1.0...v0.2.0) (2026-12-07)
+
+
+### ⚠ BREAKING CHANGES
+
+* requerir Python 3.11 o superior
+
+### Features
+
+* requerir Python 3.11 o superior ([cf8ac61](https://github.com/nicokim/omnivoice-tts-inference/commit/cf8ac611bd42051543c9075197817a46dbc4a984))
+
 ## 0.1.0 (2026-10-23)
 
 

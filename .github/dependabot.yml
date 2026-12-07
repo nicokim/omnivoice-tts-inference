@@ -1,0 +1,32 @@
+version: 2
+
+updates:
+  # Actions are pinned by SHA with a "# vX.Y.Z" comment; Dependabot updates both.
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    cooldown:
+      default-days: 7
+    groups:
+      github-actions:
+        patterns: ["*"]
+    commit-message:
+      prefix: ci
+      include: scope
+
+  # Only uv.lock moves. The floors in pyproject.toml are the minimum supported versions
+  # (CI's floor job tests them), so Dependabot must not raise them.
+  - package-ecosystem: uv
+    directory: /
+    schedule:
+      interval: weekly
+    versioning-strategy: lockfile-only
+    cooldown:
+      default-days: 7
+    groups:
+      uv:
+        patterns: ["*"]
+    commit-message:
+      prefix: chore
+      include: scope

@@ -4,6 +4,7 @@
   "packages": {
     ".": {
       "release-type": "python",
+      "bump-minor-pre-major": true,
       "package-name": "omnivoice-tts-inference",
       "include-component-in-tag": false,
       "extra-files": ["omnivoice_tts/__init__.py"]

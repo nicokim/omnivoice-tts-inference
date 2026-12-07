@@ -1,6 +1,6 @@
 [project]
 name = "omnivoice-tts-inference"
-version = "0.1.0"
+version = "0.2.0"
 description = "OmniVoice TTS inference library: generate, sentence streaming, Spanish text normalization, FlashInfer and int8"
 readme = "README.md"
 authors = [{ name = "k2-fsa/OmniVoice authors" }]
